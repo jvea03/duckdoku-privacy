@@ -4,6 +4,7 @@
   "min_build": 42,
 
   "tunables": {
+    "invites_enabled": true,
     "anchor_boost_start_day": 20783,
     "anchor_boost_end_day": 20787,
     "interstitial_from_level": 20,
